@@ -1,2 +1,11 @@
-# KRIKBUZZ_-Repository
-The project features a responsive frontend and a scalable backend with real-time data synchronization, automated demo match rotation, and database integration
+# KRIKBUZZ LIVE– 
+
+## Project Repositories
+
+- **Frontend Repository:** https://github.com/gautamsiddharth09/KRIKBUZZ_frontend
+- **Backend Repository:** https://github.com/gautamsiddharth09/KRIKBUZZ_Backend
+
+## Deployment
+
+- **Frontend:** Deployed on Vercel
+- **Backend:** Deployed on Render
